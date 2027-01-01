@@ -24,5 +24,4 @@ def calculate_bill():
         print("Calculation completed. Thank you!")
 
 
-if __name__ == "__main__":
-    calculate_bill()
+calculate_bill()
